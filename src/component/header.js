@@ -7,7 +7,7 @@ class header extends HTMLElement {
     this.dataset.rendered = "true";
     this.innerHTML = `
       <header
-      class="flex justify-between items-center py-2 px-4 bg-white max-w-[90%] md:max-w-[85%] mx-auto rounded-b-2xl"
+      class="fixed left-1/2 -translate-x-1/2 w-full flex justify-between items-center py-2 px-4 bg-white max-w-[90%] md:max-w-[85%] mx-auto rounded-b-2xl z-50"
     >
       <button type="button" id="open-menu-btn" class="cursor-pointer md:hidden">
         <i class="fa fa-bars text-2xl"></i>
